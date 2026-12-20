@@ -1,0 +1,902 @@
+[
+  {
+    "code": "PC1091",
+    "num": 1091,
+    "name": "Green Ochre",
+    "hex": "#A08C1C"
+  },
+  {
+    "code": "PC1098",
+    "num": 1098,
+    "name": "Artichoke",
+    "hex": "#7F7315"
+  },
+  {
+    "code": "PC988",
+    "num": 988,
+    "name": "Marine Green",
+    "hex": "#676210"
+  },
+  {
+    "code": "PC1004",
+    "num": 1004,
+    "name": "Yellow Chartreuse",
+    "hex": "#FFF991"
+  },
+  {
+    "code": "PC915",
+    "num": 915,
+    "name": "Lemon Yellow",
+    "hex": "#FEF769"
+  },
+  {
+    "code": "PC1097",
+    "num": 1097,
+    "name": "Moss Green",
+    "hex": "#6E6D13"
+  },
+  {
+    "code": "PC916",
+    "num": 916,
+    "name": "Canary Yellow",
+    "hex": "#FFFF6A"
+  },
+  {
+    "code": "PC1035",
+    "num": 1035,
+    "name": "Neon Yellow",
+    "hex": "#FFFF3B"
+  },
+  {
+    "code": "PC1005",
+    "num": 1005,
+    "name": "Limepeel",
+    "hex": "#C6CD55"
+  },
+  {
+    "code": "PC989",
+    "num": 989,
+    "name": "Chartreuse",
+    "hex": "#C7D35C"
+  },
+  {
+    "code": "PC1090",
+    "num": 1090,
+    "name": "Kelp Green",
+    "hex": "#738C1C"
+  },
+  {
+    "code": "PC1089",
+    "num": 1089,
+    "name": "Pale Sage",
+    "hex": "#DDEAC6"
+  },
+  {
+    "code": "PC1020",
+    "num": 1020,
+    "name": "Celadon Green",
+    "hex": "#ACBD9D"
+  },
+  {
+    "code": "PC913",
+    "num": 913,
+    "name": "Spring Green",
+    "hex": "#85CF66"
+  },
+  {
+    "code": "PC920",
+    "num": 920,
+    "name": "Light Green",
+    "hex": "#B2DDA9"
+  },
+  {
+    "code": "PC911",
+    "num": 911,
+    "name": "Olive Green",
+    "hex": "#3E5939"
+  },
+  {
+    "code": "PC912",
+    "num": 912,
+    "name": "Apple Green",
+    "hex": "#4DAD44"
+  },
+  {
+    "code": "PC289",
+    "num": 289,
+    "name": "Grey Green Light",
+    "hex": "#CAD9CB"
+  },
+  {
+    "code": "PC120",
+    "num": 120,
+    "name": "Sap Green Light",
+    "hex": "#78A87C"
+  },
+  {
+    "code": "PC109",
+    "num": 109,
+    "name": "Prussian Green",
+    "hex": "#113B15"
+  },
+  {
+    "code": "PC1096",
+    "num": 1096,
+    "name": "Kelly Green",
+    "hex": "#2F6943"
+  },
+  {
+    "code": "PC909",
+    "num": 909,
+    "name": "Grass Green",
+    "hex": "#158245"
+  },
+  {
+    "code": "PC908",
+    "num": 908,
+    "name": "Dark Green",
+    "hex": "#00512D"
+  },
+  {
+    "code": "PC907",
+    "num": 907,
+    "name": "Peacock Green",
+    "hex": "#004729"
+  },
+  {
+    "code": "PC1021",
+    "num": 1021,
+    "name": "Jade Green",
+    "hex": "#74BD9F"
+  },
+  {
+    "code": "PC910",
+    "num": 910,
+    "name": "True Green",
+    "hex": "#0BBF7E"
+  },
+  {
+    "code": "PC1006",
+    "num": 1006,
+    "name": "Parrot Green",
+    "hex": "#00B092"
+  },
+  {
+    "code": "PC992",
+    "num": 992,
+    "name": "Light Aqua",
+    "hex": "#68CDC4"
+  },
+  {
+    "code": "PC105",
+    "num": 105,
+    "name": "Cobalt Turquoise",
+    "hex": "#006769"
+  },
+  {
+    "code": "PC1088",
+    "num": 1088,
+    "name": "Muted Turquoise",
+    "hex": "#51B7C3"
+  },
+  {
+    "code": "PC905",
+    "num": 905,
+    "name": "Aquamarine",
+    "hex": "#008C9E"
+  },
+  {
+    "code": "PC919",
+    "num": 919,
+    "name": "Non-Photo Blue",
+    "hex": "#00BBD4"
+  },
+  {
+    "code": "PC936",
+    "num": 936,
+    "name": "Slate Grey",
+    "hex": "#347E8F"
+  },
+  {
+    "code": "PC1022",
+    "num": 1022,
+    "name": "Mediterranean Blue",
+    "hex": "#007E9E"
+  },
+  {
+    "code": "PC1086",
+    "num": 1086,
+    "name": "Sky Blue Light",
+    "hex": "#B1E1F0"
+  },
+  {
+    "code": "PC1027",
+    "num": 1027,
+    "name": "Peacock Blue",
+    "hex": "#00739A"
+  },
+  {
+    "code": "PC903",
+    "num": 903,
+    "name": "True Blue",
+    "hex": "#007EB4"
+  },
+  {
+    "code": "PC1040",
+    "num": 1040,
+    "name": "Electric Blue",
+    "hex": "#008ACF"
+  },
+  {
+    "code": "PC1067",
+    "num": 1067,
+    "name": "90% Cool Grey",
+    "hex": "#2D4A5A"
+  },
+  {
+    "code": "PC906",
+    "num": 906,
+    "name": "Copenhagen Blue",
+    "hex": "#005B8E"
+  },
+  {
+    "code": "PC1023",
+    "num": 1023,
+    "name": "Cloud Blue",
+    "hex": "#C7DDEA"
+  },
+  {
+    "code": "PC103",
+    "num": 103,
+    "name": "Cerulean Blue",
+    "hex": "#005895"
+  },
+  {
+    "code": "PC901",
+    "num": 901,
+    "name": "Indigo Blue",
+    "hex": "#002F50"
+  },
+  {
+    "code": "PC904",
+    "num": 904,
+    "name": "Light Cerulean Blue",
+    "hex": "#94C7EB"
+  },
+  {
+    "code": "PC1103",
+    "num": 1103,
+    "name": "Caribbean Sea",
+    "hex": "#8BBBE0"
+  },
+  {
+    "code": "PC1101",
+    "num": 1101,
+    "name": "Denim Blue",
+    "hex": "#004993"
+  },
+  {
+    "code": "PC1087",
+    "num": 1087,
+    "name": "Powder Blue",
+    "hex": "#C3D8EE"
+  },
+  {
+    "code": "PC1024",
+    "num": 1024,
+    "name": "Blue Slate",
+    "hex": "#94B2D6"
+  },
+  {
+    "code": "PC1102",
+    "num": 1102,
+    "name": "Blue Lake",
+    "hex": "#568BD2"
+  },
+  {
+    "code": "PC1079",
+    "num": 1079,
+    "name": "Blue Violet Lake",
+    "hex": "#4575BF"
+  },
+  {
+    "code": "PC1100",
+    "num": 1100,
+    "name": "China Blue",
+    "hex": "#315AC7"
+  },
+  {
+    "code": "PC1025",
+    "num": 1025,
+    "name": "Periwinkle",
+    "hex": "#50549B"
+  },
+  {
+    "code": "PC133",
+    "num": 133,
+    "name": "Cobalt Blue Hue",
+    "hex": "#32358B"
+  },
+  {
+    "code": "PC933",
+    "num": 933,
+    "name": "Violet Blue",
+    "hex": "#000092"
+  },
+  {
+    "code": "PC208",
+    "num": 208,
+    "name": "Indanthrone Blue",
+    "hex": "#000059"
+  },
+  {
+    "code": "PC902",
+    "num": 902,
+    "name": "Ultramarine",
+    "hex": "#19189E"
+  },
+  {
+    "code": "PC932",
+    "num": 932,
+    "name": "Violet",
+    "hex": "#44308F"
+  },
+  {
+    "code": "PC132",
+    "num": 132,
+    "name": "Dioxazine Purple Hue",
+    "hex": "#2B1A68"
+  },
+  {
+    "code": "PC1007",
+    "num": 1007,
+    "name": "Imperial Violet",
+    "hex": "#230B65"
+  },
+  {
+    "code": "PC1104",
+    "num": 1104,
+    "name": "Amethyst",
+    "hex": "#7E5EA8"
+  },
+  {
+    "code": "PC1008",
+    "num": 1008,
+    "name": "Parma Violet",
+    "hex": "#8E69BA"
+  },
+  {
+    "code": "PC1026",
+    "num": 1026,
+    "name": "Greyed Lavender",
+    "hex": "#CFBDDC"
+  },
+  {
+    "code": "PC931",
+    "num": 931,
+    "name": "Dark Purple",
+    "hex": "#652B84"
+  },
+  {
+    "code": "PC996",
+    "num": 996,
+    "name": "Black Grape",
+    "hex": "#320341"
+  },
+  {
+    "code": "PC1105",
+    "num": 1105,
+    "name": "Orchid",
+    "hex": "#C58BC0"
+  },
+  {
+    "code": "PC1009",
+    "num": 1009,
+    "name": "Dahlia Purple",
+    "hex": "#8D007B"
+  },
+  {
+    "code": "PC1078",
+    "num": 1078,
+    "name": "Black Cherry",
+    "hex": "#520040"
+  },
+  {
+    "code": "PC995",
+    "num": 995,
+    "name": "Mulberry",
+    "hex": "#A9007B"
+  },
+  {
+    "code": "PC1038",
+    "num": 1038,
+    "name": "Neon Pink",
+    "hex": "#FF34C0"
+  },
+  {
+    "code": "PC994",
+    "num": 994,
+    "name": "Process Red",
+    "hex": "#D74893"
+  },
+  {
+    "code": "PC993",
+    "num": 993,
+    "name": "Hot Pink",
+    "hex": "#FF8BBF"
+  },
+  {
+    "code": "PC195",
+    "num": 195,
+    "name": "Pomegranate",
+    "hex": "#870038"
+  },
+  {
+    "code": "PC1014",
+    "num": 1014,
+    "name": "Deco Pink",
+    "hex": "#FFD5E3"
+  },
+  {
+    "code": "PC930",
+    "num": 930,
+    "name": "Magenta",
+    "hex": "#A12049"
+  },
+  {
+    "code": "PC937",
+    "num": 937,
+    "name": "Tuscan Red",
+    "hex": "#6F2436"
+  },
+  {
+    "code": "PC929",
+    "num": 929,
+    "name": "Pink",
+    "hex": "#F3889E"
+  },
+  {
+    "code": "PC1017",
+    "num": 1017,
+    "name": "Clay Rose",
+    "hex": "#C2A9AE"
+  },
+  {
+    "code": "PC1019",
+    "num": 1019,
+    "name": "Rosy Beige",
+    "hex": "#D1BDC1"
+  },
+  {
+    "code": "PC1029",
+    "num": 1029,
+    "name": "Mahogany Red",
+    "hex": "#8C0821"
+  },
+  {
+    "code": "PC1018",
+    "num": 1018,
+    "name": "Pink Rose",
+    "hex": "#ECB7C1"
+  },
+  {
+    "code": "PC1095",
+    "num": 1095,
+    "name": "Black Raspberry",
+    "hex": "#3B0A12"
+  },
+  {
+    "code": "PC924",
+    "num": 924,
+    "name": "Crimson Red",
+    "hex": "#B42830"
+  },
+  {
+    "code": "PC1013",
+    "num": 1013,
+    "name": "Deco Peach",
+    "hex": "#FEE3E4"
+  },
+  {
+    "code": "PC1030",
+    "num": 1030,
+    "name": "Raspberry",
+    "hex": "#A31719"
+  },
+  {
+    "code": "PC122",
+    "num": 122,
+    "name": "Permanent Red",
+    "hex": "#F60000"
+  },
+  {
+    "code": "PC925",
+    "num": 925,
+    "name": "Crimson Lake",
+    "hex": "#880503"
+  },
+  {
+    "code": "PC926",
+    "num": 926,
+    "name": "Carmine Red",
+    "hex": "#DB3129"
+  },
+  {
+    "code": "PC928",
+    "num": 928,
+    "name": "Blush Pink",
+    "hex": "#FFBCB8"
+  },
+  {
+    "code": "PC923",
+    "num": 923,
+    "name": "Scarlet Lake",
+    "hex": "#D22909"
+  },
+  {
+    "code": "PC946",
+    "num": 946,
+    "name": "Dark Brown",
+    "hex": "#431F16"
+  },
+  {
+    "code": "PC1001",
+    "num": 1001,
+    "name": "Salmon Pink",
+    "hex": "#F9AF9C"
+  },
+  {
+    "code": "PC1082",
+    "num": 1082,
+    "name": "Chocolate",
+    "hex": "#481B0F"
+  },
+  {
+    "code": "PC1080",
+    "num": 1080,
+    "name": "Beige Sienna",
+    "hex": "#DDA492"
+  },
+  {
+    "code": "PC1092",
+    "num": 1092,
+    "name": "Nectar",
+    "hex": "#E2947B"
+  },
+  {
+    "code": "PC939",
+    "num": 939,
+    "name": "Peach",
+    "hex": "#F1A78D"
+  },
+  {
+    "code": "PC1083",
+    "num": 1083,
+    "name": "Putty Beige",
+    "hex": "#DECDC7"
+  },
+  {
+    "code": "PC922",
+    "num": 922,
+    "name": "Poppy Red",
+    "hex": "#FF4908"
+  },
+  {
+    "code": "PC1093",
+    "num": 1093,
+    "name": "Seashell Pink",
+    "hex": "#F4D1C4"
+  },
+  {
+    "code": "PC1081",
+    "num": 1081,
+    "name": "Chestnut",
+    "hex": "#672F17"
+  },
+  {
+    "code": "PC927",
+    "num": 927,
+    "name": "Light Peach",
+    "hex": "#FED9C8"
+  },
+  {
+    "code": "PC1031",
+    "num": 1031,
+    "name": "Henna",
+    "hex": "#994924"
+  },
+  {
+    "code": "PC947",
+    "num": 947,
+    "name": "Dark Umber",
+    "hex": "#422B20"
+  },
+  {
+    "code": "PC118",
+    "num": 118,
+    "name": "Cadmium Orange Hue",
+    "hex": "#E9773D"
+  },
+  {
+    "code": "PC921",
+    "num": 921,
+    "name": "Pale Vermilion",
+    "hex": "#FA6610"
+  },
+  {
+    "code": "PC944",
+    "num": 944,
+    "name": "Terra Cotta",
+    "hex": "#A14107"
+  },
+  {
+    "code": "PC945",
+    "num": 945,
+    "name": "Sienna Brown",
+    "hex": "#9F430A"
+  },
+  {
+    "code": "PC918",
+    "num": 918,
+    "name": "Orange",
+    "hex": "#FF6E12"
+  },
+  {
+    "code": "PC1032",
+    "num": 1032,
+    "name": "Pumpkin Orange",
+    "hex": "#DE6619"
+  },
+  {
+    "code": "PC1099",
+    "num": 1099,
+    "name": "Espresso",
+    "hex": "#533D2E"
+  },
+  {
+    "code": "PC1085",
+    "num": 1085,
+    "name": "Peach Beige",
+    "hex": "#F8E4D6"
+  },
+  {
+    "code": "PC1036",
+    "num": 1036,
+    "name": "Neon Orange",
+    "hex": "#FF7716"
+  },
+  {
+    "code": "PC943",
+    "num": 943,
+    "name": "Burnt Ochre",
+    "hex": "#9F5215"
+  },
+  {
+    "code": "PC1033",
+    "num": 1033,
+    "name": "Mineral Orange",
+    "hex": "#E68C3F"
+  },
+  {
+    "code": "PC1084",
+    "num": 1084,
+    "name": "Ginger Root",
+    "hex": "#E7CEB1"
+  },
+  {
+    "code": "PC941",
+    "num": 941,
+    "name": "Light Umber",
+    "hex": "#7F633F"
+  },
+  {
+    "code": "PC997",
+    "num": 997,
+    "name": "Beige",
+    "hex": "#FADDB2"
+  },
+  {
+    "code": "PC1002",
+    "num": 1002,
+    "name": "Yellowed Orange",
+    "hex": "#FFA723"
+  },
+  {
+    "code": "PC940",
+    "num": 940,
+    "name": "Sand",
+    "hex": "#FAE0B7"
+  },
+  {
+    "code": "PC140",
+    "num": 140,
+    "name": "Eggshell",
+    "hex": "#FFEAC6"
+  },
+  {
+    "code": "PC1034",
+    "num": 1034,
+    "name": "Goldenrod",
+    "hex": "#E8A42C"
+  },
+  {
+    "code": "PC1028",
+    "num": 1028,
+    "name": "Bronze",
+    "hex": "#A17315"
+  },
+  {
+    "code": "PC1012",
+    "num": 1012,
+    "name": "Jasmine",
+    "hex": "#FFDD93"
+  },
+  {
+    "code": "PC1094",
+    "num": 1094,
+    "name": "Sandbar Brown",
+    "hex": "#866210"
+  },
+  {
+    "code": "PC950",
+    "num": 950,
+    "name": "Metallic Gold",
+    "hex": "#AC8B3C"
+  },
+  {
+    "code": "PC942",
+    "num": 942,
+    "name": "Yellow Ochre",
+    "hex": "#DAAD41"
+  },
+  {
+    "code": "PC1003",
+    "num": 1003,
+    "name": "Spanish Orange",
+    "hex": "#FFC12A"
+  },
+  {
+    "code": "PC948",
+    "num": 948,
+    "name": "Sepia",
+    "hex": "#352D14"
+  },
+  {
+    "code": "PC914",
+    "num": 914,
+    "name": "Cream",
+    "hex": "#FFF4C8"
+  },
+  {
+    "code": "PC917",
+    "num": 917,
+    "name": "Sunburst Yellow",
+    "hex": "#FFD62F"
+  },
+  {
+    "code": "PC1011",
+    "num": 1011,
+    "name": "Deco Yellow",
+    "hex": "#FFF1AB"
+  },
+  {
+    "code": "PC1068",
+    "num": 1068,
+    "name": "10% French Grey",
+    "hex": "#E9E7DD"
+  },
+  {
+    "code": "PC938",
+    "num": 938,
+    "name": "White",
+    "hex": "#FFFFFF"
+  },
+  {
+    "code": "PC1050",
+    "num": 1050,
+    "name": "10% Warm Grey",
+    "hex": "#EAE8EA"
+  },
+  {
+    "code": "PC1059",
+    "num": 1059,
+    "name": "10% Cool Grey",
+    "hex": "#E6E8E8"
+  },
+  {
+    "code": "PC1060",
+    "num": 1060,
+    "name": "20% Cool Grey",
+    "hex": "#D9DDE2"
+  },
+  {
+    "code": "PC1051",
+    "num": 1051,
+    "name": "20% Warm Grey",
+    "hex": "#D5D3D5"
+  },
+  {
+    "code": "PC1069",
+    "num": 1069,
+    "name": "20% French Grey",
+    "hex": "#D4D3C9"
+  },
+  {
+    "code": "PC1061",
+    "num": 1061,
+    "name": "30% Cool Grey",
+    "hex": "#C7CED5"
+  },
+  {
+    "code": "PC1052",
+    "num": 1052,
+    "name": "30% Warm Grey",
+    "hex": "#C2BBBB"
+  },
+  {
+    "code": "PC1070",
+    "num": 1070,
+    "name": "30% French Grey",
+    "hex": "#C1BFB8"
+  },
+  {
+    "code": "PC1063",
+    "num": 1063,
+    "name": "50% Cool Grey",
+    "hex": "#A7B0B8"
+  },
+  {
+    "code": "PC1072",
+    "num": 1072,
+    "name": "50% French Grey",
+    "hex": "#ABA4A1"
+  },
+  {
+    "code": "PC949",
+    "num": 949,
+    "name": "Silver",
+    "hex": "#A3A1A3"
+  },
+  {
+    "code": "PC1054",
+    "num": 1054,
+    "name": "50% Warm Grey",
+    "hex": "#A299A1"
+  },
+  {
+    "code": "PC1065",
+    "num": 1065,
+    "name": "70% Cool Grey",
+    "hex": "#7C8C8E"
+  },
+  {
+    "code": "PC1074",
+    "num": 1074,
+    "name": "70% French Grey",
+    "hex": "#7B6D62"
+  },
+  {
+    "code": "PC1056",
+    "num": 1056,
+    "name": "70% Warm Grey",
+    "hex": "#6D6262"
+  },
+  {
+    "code": "PC1058",
+    "num": 1058,
+    "name": "90% Warm Grey",
+    "hex": "#554A4A"
+  },
+  {
+    "code": "PC1076",
+    "num": 1076,
+    "name": "90% French Grey",
+    "hex": "#292726"
+  },
+  {
+    "code": "PC935",
+    "num": 935,
+    "name": "Black",
+    "hex": "#000000"
+  }
+]
